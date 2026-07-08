@@ -12,13 +12,13 @@ export function SiteHeader() {
         </Link>
         <nav className="flex items-center gap-8">
           <Link to="/about" className={navLink} activeProps={active}>
-            About
+            Om os
           </Link>
           <Link to="/case-studies" className={navLink} activeProps={active}>
-            Case Studies
+            Cases
           </Link>
           <Link to="/contact" className={navLink} activeProps={active}>
-            Contact
+            Kontakt
           </Link>
         </nav>
       </div>

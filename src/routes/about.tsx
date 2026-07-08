@@ -19,24 +19,24 @@ const team = [
   {
     name: "Aria Nakamura",
     role: "Founder & Principal",
-    bio: "20 years leading transformations across healthcare, finance, and technology. Formerly at McKinsey and IDEO.",
+    bio: "20 års erfaring med at lede transformationer inden for sundhedsvæsenet, finans og teknologi. Tidligere hos McKinsey og IDEO.",
   },
   {
     name: "Marcus Ellery",
     role: "Head of Leadership Practice",
-    bio: "Executive coach and organizational psychologist. Faculty at INSEAD's change leadership program.",
+    bio: "Executive coach og organisationspsykolog. Fakultet ved INSEAD's program for forandringsledelse.",
   },
   {
     name: "Priya Shankar",
     role: "Culture & Systems Lead",
-    bio: "Behavioral scientist focused on how rituals, incentives, and language shape organizational culture.",
+    bio: "Adfærdsforsker med fokus på, hvordan ritualer, incitamenter og sprog former organisationskulturen.",
   },
 ];
 
 const values = [
-  { title: "Listen first", desc: "We enter every engagement with curiosity, not conclusions." },
-  { title: "Guide, don't dictate", desc: "Sustainable change belongs to your people, not to a consultant's deck." },
-  { title: "Design for the long arc", desc: "We measure success in what remains after we leave." },
+  { title: "Lyt først", desc: "Vi går ind i hvert engagement med nysgerrighed, ikke konklusioner." },
+  { title: "Guidér, don't dictate", desc: "Bæredygtig forandring tilhører dine medarbejdere, ikke en konsulents præsentation." },
+  { title: "Design for the long arc", desc: "Vi måler succes på, hvad der forbliver, efter vi har forladt." },
 ];
 
 function About() {
@@ -48,19 +48,19 @@ function About() {
         <div className="mx-auto max-w-5xl">
           <FadeUp>
             <p className="text-sm font-medium uppercase tracking-[0.2em] text-accent">
-              About
+              Om os
             </p>
           </FadeUp>
           <FadeUp delay={0.1}>
             <h1 className="mt-6 max-w-3xl font-heading text-4xl leading-[1.15] text-foreground md:text-6xl">
-              A small practice, built for consequential change.
+              Et mindre konsulenthus skabt til forandringer, der gør en reel forskel.
             </h1>
           </FadeUp>
           <FadeUp delay={0.2}>
             <p className="mt-8 max-w-2xl text-lg leading-relaxed text-muted-foreground md:text-xl">
-              Meridian was founded in 2008 on a simple conviction: organizations
-              don't need more frameworks — they need thinking partners who take
-              the human side of change as seriously as the strategic one.
+              Meridian blev grundlagt i 2008 på en enkel overbevisning: organisationer
+              har ikke brug for flere rammeværk — de har brug for tænkepartnere, der tager
+              den menneskelige side af forandring lige så alvorligt som den strategiske.
             </p>
           </FadeUp>
         </div>
@@ -70,7 +70,7 @@ function About() {
         <div className="mx-auto max-w-5xl">
           <FadeUp>
             <p className="text-sm font-medium uppercase tracking-[0.2em] text-accent">
-              What we believe
+              Det tror vi på
             </p>
           </FadeUp>
           <div className="mt-12 grid gap-10 md:grid-cols-3">
@@ -90,12 +90,12 @@ function About() {
         <div className="mx-auto max-w-5xl">
           <FadeUp>
             <p className="text-sm font-medium uppercase tracking-[0.2em] text-accent">
-              The team
+              Teamet
             </p>
           </FadeUp>
           <FadeUp delay={0.05}>
             <h2 className="mt-4 font-heading text-3xl text-foreground md:text-4xl">
-              Practitioners, not presenters.
+              Praktikere – ikke blot oplægsholdere.
             </h2>
           </FadeUp>
           <div className="mt-14 grid gap-12 md:grid-cols-3">

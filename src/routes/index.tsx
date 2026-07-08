@@ -7,7 +7,7 @@ import { FadeUp } from "@/components/fade-up";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Meridian — Change Management Consultancy" },
+      { title: "Meridian — Forandringsledelseskonsulent" },
       { name: "description", content: "Helping organizations navigate transformation with clarity, purpose, and lasting impact." },
     ],
   }),
@@ -24,10 +24,10 @@ const fadeUp = {
 };
 
 const stats = [
-  { value: "200+", label: "Transformations delivered" },
-  { value: "18", label: "Years guiding change" },
-  { value: "96%", label: "Client return rate" },
-  { value: "12", label: "Industries served" },
+  { value: "200+", label: "Gennemførte transformationer" },
+  { value: "18", label: "Års erfaring med forandringsledelse" },
+  { value: "96%", label: "Tilfredse kunder" },
+  { value: "12", label: "Brancher betjent" },
 ];
 
 const clients = [
@@ -37,13 +37,13 @@ const clients = [
 const testimonials = [
   {
     quote:
-      "Meridian didn't hand us a playbook — they walked beside us. Our restructure landed with our people, not around them.",
+      "Meridian gav os ikke en playbook — de gik ved vores side. Vores omstrukturering landede hos vores medarbejdere, ikke omkring dem.",
     name: "Elena Marsh",
     role: "COO, Northwind Logistics",
   },
   {
     quote:
-      "The clarity they brought to a messy cultural moment was extraordinary. We came out of it more aligned than we've ever been.",
+      "Den klarhed, de bragte til et rodet kulturelt øjeblik, var ekstraordinær. Vi kom ud af det mere aligned, end vi nogensinde har været.",
     name: "David Okafor",
     role: "CEO, Atlas & Co",
   },
@@ -64,7 +64,7 @@ function Index() {
             variants={fadeUp}
             className="text-sm font-medium uppercase tracking-[0.2em] text-accent"
           >
-            Change Management Consultancy
+            Forandringsledelseskonsulent
           </motion.p>
           <motion.h1
             initial="hidden"
@@ -73,9 +73,9 @@ function Index() {
             variants={fadeUp}
             className="mt-6 font-heading text-4xl leading-[1.15] text-foreground md:text-6xl lg:text-7xl"
           >
-            Navigate transformation
+            Naviger forandring
             <br />
-            with clarity &amp; purpose
+            med klarhed &amp; formål
           </motion.h1>
           <motion.p
             initial="hidden"
@@ -84,8 +84,7 @@ function Index() {
             variants={fadeUp}
             className="mt-8 max-w-xl text-lg leading-relaxed text-muted-foreground md:text-xl"
           >
-            We help organizations move through change with intention — aligning
-            people, strategy, and culture to create transformation that lasts.
+            Vi hjælper organisationer med at gennemføre forandringer med omtanke — ved at skabe sammenhæng mellem mennesker, strategi og kultur, så forandringerne får en varig effekt.
           </motion.p>
           <motion.div
             initial="hidden"
@@ -98,13 +97,13 @@ function Index() {
               to="/contact"
               className="inline-flex items-center justify-center rounded-md bg-primary px-7 py-3 text-sm font-medium text-primary-foreground transition-all duration-300 hover:bg-primary/90 hover:shadow-lg"
             >
-              Start a conversation
+              Start en samtale
             </Link>
             <Link
               to="/case-studies"
               className="inline-flex items-center justify-center rounded-md border border-border px-7 py-3 text-sm font-medium text-foreground transition-colors hover:bg-secondary"
             >
-              See our work
+              Se vores arbejde
             </Link>
           </motion.div>
         </div>
@@ -114,7 +113,7 @@ function Index() {
       <section className="border-y border-border/60 bg-secondary/50 px-6 py-10 md:px-12">
         <div className="mx-auto max-w-5xl">
           <p className="text-center text-xs font-medium uppercase tracking-[0.25em] text-muted-foreground">
-            Trusted by leaders across industries
+            Betroet af ledere på tværs af brancher
           </p>
           <div className="mt-8 grid grid-cols-2 gap-x-8 gap-y-6 sm:grid-cols-3 md:grid-cols-6">
             {clients.map((c) => (
@@ -135,18 +134,15 @@ function Index() {
           <div className="grid gap-12 md:grid-cols-2 md:gap-16">
             <FadeUp>
               <p className="text-sm font-medium uppercase tracking-[0.2em] text-accent">
-                Our Approach
+                Vores tilgang
               </p>
               <h2 className="mt-4 font-heading text-3xl leading-tight text-foreground md:text-4xl">
-                Change is not a process to manage. It is a journey to guide.
+                Forandringer er ikke en proces, der skal styres – de er en rejse, der skal ledes.
               </h2>
             </FadeUp>
             <FadeUp delay={0.15} className="flex flex-col justify-center">
               <p className="text-base leading-relaxed text-muted-foreground md:text-lg">
-                Every organization has its own rhythm. We begin by listening — to
-                your people, your culture, your history — then co-create a path
-                forward that feels authentic, not imposed. Our work is rooted in
-                empathy, informed by experience, and designed for sustainable impact.
+                Enhver organisation har sin egen rytme. Derfor begynder vi med at lytte – til jeres medarbejdere, kultur og historie – og skaber derefter i fællesskab en vej frem, der opleves autentisk frem for påtvunget. Vores arbejde bygger på empati, erfaring og et fokus på bæredygtige resultater.
               </p>
             </FadeUp>
           </div>
@@ -176,7 +172,7 @@ function Index() {
         <div className="mx-auto max-w-5xl">
           <FadeUp>
             <p className="text-sm font-medium uppercase tracking-[0.2em] text-accent">
-              What We Do
+              Hvad vi tilbyder
             </p>
           </FadeUp>
           <FadeUp delay={0.05}>
@@ -188,16 +184,16 @@ function Index() {
           <div className="mt-14 grid gap-10 md:grid-cols-3">
             {[
               {
-                title: "Organizational Transformation",
-                desc: "Restructure with purpose. We help leadership teams redesign operating models while preserving the human fabric that makes your organization unique.",
+                title: "Organisationsudvikling",
+                desc: "Omstrukturér med formål. Vi hjælper lederteams med at redesigne driftsmodeller, samtidig med at vi bevarer det menneskelige stof, der gør jeres organisation unik.",
               },
               {
-                title: "Leadership Coaching",
-                desc: "Equip your leaders to guide others through uncertainty. Our coaching builds resilience, emotional intelligence, and strategic clarity.",
+                title: "Ledelsescoaching",
+                desc: "Udstyr dine ledere til at guide andre gennem usikkerhed. Vores coaching bygger på modstandskraft, følelsesmæssig intelligens og strategisk klarhed.",
               },
               {
-                title: "Culture Alignment",
-                desc: "Align behaviors with values. We map cultural currents, identify friction points, and co-create rituals that reinforce the culture you want.",
+                title: "Kulturtilpasning",
+                desc: "Tilpas adfærd med værdier. Vi kortlægger kulturelle strømninger, identificerer friktionspunkter og skaber ritualer, der styrker den ønskede kultur.",
               },
             ].map((service, i) => (
               <FadeUp key={service.title} delay={0.1 + i * 0.1} className="group">
@@ -219,7 +215,7 @@ function Index() {
         <div className="mx-auto max-w-5xl">
           <FadeUp>
             <p className="text-sm font-medium uppercase tracking-[0.2em] text-accent">
-              In Their Words
+              Det siger vores kunder
             </p>
           </FadeUp>
           <div className="mt-12 grid gap-12 md:grid-cols-2 md:gap-16">
@@ -243,20 +239,19 @@ function Index() {
         <div className="mx-auto max-w-3xl text-center">
           <FadeUp>
             <p className="text-sm font-medium uppercase tracking-[0.2em] text-accent">
-              Begin the Conversation
+              Start samtalen
             </p>
             <h2 className="mt-4 font-heading text-3xl leading-tight text-foreground md:text-4xl">
-              Every meaningful change starts with a single conversation
+              Enhver meningsfuld forandring starter med en enkelt samtale
             </h2>
             <p className="mx-auto mt-6 max-w-lg text-base leading-relaxed text-muted-foreground md:text-lg">
-              Tell us where you are, where you want to go, and what stands in
-              the way. We will respond within one business day.
+              Fortæl os, hvor du er, hvor du vil hen, og hvad der står i vejen. Vi vil svare inden for en arbejdsdag.
             </p>
             <Link
               to="/contact"
               className="mt-10 inline-flex items-center justify-center rounded-md bg-primary px-8 py-3.5 text-sm font-medium text-primary-foreground transition-all duration-300 hover:bg-primary/90 hover:shadow-lg"
             >
-              Get in Touch
+              Kontakt os
             </Link>
           </FadeUp>
         </div>

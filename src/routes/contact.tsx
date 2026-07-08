@@ -54,18 +54,17 @@ function Contact() {
           <div>
             <FadeUp>
               <p className="text-sm font-medium uppercase tracking-[0.2em] text-accent">
-                Contact
+                Kontakt
               </p>
             </FadeUp>
             <FadeUp delay={0.1}>
               <h1 className="mt-6 font-heading text-4xl leading-[1.15] text-foreground md:text-5xl">
-                Let's begin a conversation.
+                Lad os starte en samtale.
               </h1>
             </FadeUp>
             <FadeUp delay={0.2}>
               <p className="mt-6 text-base leading-relaxed text-muted-foreground md:text-lg">
-                Tell us where you are, where you want to go, and what stands
-                in the way. We respond to every message within one business day.
+                Fortæl os, hvor du er, hvor du vil hen, og hvad der står i vejen. Vi svarer på alle henvendelser inden for en arbejdsdag.
               </p>
             </FadeUp>
 
@@ -90,20 +89,20 @@ function Contact() {
           <FadeUp delay={0.15}>
             <div className="rounded-lg border border-border/70 bg-secondary/40 p-8 md:p-10">
               {status === "sent" ? (
-                <div className="flex min-h-[400px] flex-col items-center justify-center text-center">
-                  <p className="font-heading text-2xl text-foreground">Thank you.</p>
+                <div className="flex min-h-100 flex-col items-center justify-center text-center">
+                  <p className="font-heading text-2xl text-foreground">Tak.</p>
                   <p className="mt-3 max-w-sm text-sm text-muted-foreground">
-                    Your message is with us. We'll be in touch within one business day.
+                    Din besked er modtaget. Vi vender tilbage inden for en arbejdsdag.
                   </p>
                 </div>
               ) : (
                 <form onSubmit={handleSubmit} className="space-y-5" noValidate>
-                  <Field label="Name" name="name" error={errors.name} />
+                  <Field label="Navn" name="name" error={errors.name} />
                   <Field label="Email" name="email" type="email" error={errors.email} />
-                  <Field label="Organization" name="organization" error={errors.organization} />
+                  <Field label="Organisation" name="organization" error={errors.organization} />
                   <div>
                     <label className="text-xs uppercase tracking-[0.15em] text-muted-foreground">
-                      Message
+                      Besked
                     </label>
                     <textarea
                       name="message"
@@ -118,7 +117,7 @@ function Contact() {
                     type="submit"
                     className="w-full rounded-md bg-primary px-6 py-3 text-sm font-medium text-primary-foreground transition-all hover:bg-primary/90 hover:shadow-lg"
                   >
-                    Send message
+                    Send besked
                   </button>
                 </form>
               )}

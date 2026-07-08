@@ -8,7 +8,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Meridian — Change Management Consultancy" },
+      { title: "Meridian — Forandringsledelseskonsulent" },
       { name: "description", content: "Helping organizations navigate transformation with clarity, purpose, and lasting impact." },
     ],
     links: [

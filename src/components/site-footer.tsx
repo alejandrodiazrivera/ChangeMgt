@@ -6,18 +6,18 @@ export function SiteFooter() {
         <div className="grid gap-10 md:grid-cols-4">
           <div className="md:col-span-2">
             <span className="font-heading text-xl text-primary">Meridian</span>
-            <p className="mt-3 max-w-sm text-sm leading-relaxed text-muted-foreground">Change management consultancy helping organizations navigate transformation with clarity, purpose, and lasting impact.</p>
+            <p className="mt-3 max-w-sm text-sm leading-relaxed text-muted-foreground">Forandringsledelseskonsulent, der hjælper organisationer med at navigere forandringer med klarhed, retning og varige resultater.</p>
           </div>
           <div>
-            <p className="text-xs font-medium uppercase tracking-[0.2em] text-accent">Explore</p>
+            <p className="text-xs font-medium uppercase tracking-[0.2em] text-accent">Udforsk</p>
             <ul className="mt-4 space-y-2 text-sm text-muted-foreground">
-              <li><Link to="/about" className="hover:text-foreground">About</Link></li>
-              <li><Link to="/case-studies" className="hover:text-foreground">Case Studies</Link></li>
-              <li><Link to="/contact" className="hover:text-foreground">Contact</Link></li>
+              <li><Link to="/about" className="hover:text-foreground">Om os</Link></li>
+              <li><Link to="/case-studies" className="hover:text-foreground">Cases</Link></li>
+              <li><Link to="/contact" className="hover:text-foreground">Kontakt</Link></li>
             </ul>
           </div>
           <div>
-            <p className="text-xs font-medium uppercase tracking-[0.2em] text-accent">Contact</p>
+            <p className="text-xs font-medium uppercase tracking-[0.2em] text-accent">Kontakt</p>
             <ul className="mt-4 space-y-2 text-sm text-muted-foreground">
               <li>alejandrodiazrivera@outlook.com</li>
               <li>+45 26492616</li>
