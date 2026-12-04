@@ -6,7 +6,11 @@ import { routeTree } from "./routeTree.gen";
 import "./styles.css";
 
 const queryClient = new QueryClient();
-const router = createRouter({ routeTree, context: { queryClient } });
+const router = createRouter({
+  routeTree,
+  context: { queryClient },
+  basepath: import.meta.env.BASE_URL.replace(/\/$/, "") || "/",
+});
 
 declare module "@tanstack/react-router" {
   interface Register { router: typeof router; }
